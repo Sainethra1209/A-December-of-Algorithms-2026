@@ -1,0 +1,14 @@
+n = int(input())
+m = int(input())
+k = int(input())
+l1 = []
+l2 = []
+
+for i in range(n):
+    l1.append(int(input()))
+for j in range(m):
+    l2.append(int(input()))
+
+l1.extend(l2)
+l1.sort()
+print(l1[k-1])
